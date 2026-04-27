@@ -1,5 +1,4 @@
 import { test } from '@playwright/test';
-import { title } from 'process';
 test ('demo test', async ({ page }) => {
     await page.goto("https://material.playwrightvn.com/04-xpath-personal-notes.html");
     
