@@ -14,7 +14,8 @@ test.describe('Full method', async () => {
 
             }
         });
-        const responseBody = await response.json();
+        const responseBody = await response.json();//json là lấy ra dạng json, có thể là response.text() để lấy ra dạng text
+    
         console.log(responseBody);
         //lấy ra id
         id = responseBody.todo.id;
@@ -30,3 +31,6 @@ test.describe('Full method', async () => {
         console.log(responseDeleteBody);
     });
 })
+//response text : lấy dạng text
+//const responseText = await response.text();
+//const responseJson = JSON.parse(responseText); //chuyển text sang json
