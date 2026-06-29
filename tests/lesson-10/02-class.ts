@@ -47,6 +47,7 @@ class DashboardPage extends LoginPage {
     heading : string; //heading là thuộc tính của class DashboardPage
     constructor (headingLoc : string, usernametest : string, password : string) {
         super(usernametest, password); //super là từ khóa để gọi constructor của class cha LoginPage, truyền tham số usernametest và password vào constructor của class cha để khởi tạo các thuộc tính usernameLoc và passwordLoc của class cha
+        //ê thằng cha hãy khởi tạo các thuộc tính usernameLoc và passwordLoc của class cha bằng các tham số usernametest và password truyền vào constructor của class con DashboardPage
         this.heading = headingLoc;
     }
 }
